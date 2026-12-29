@@ -56,7 +56,7 @@
     "dist/src"
   ],
   "dependencies": {
-    "@cubejs-backend/athena-driver": "1.1.11",
+    "@cubejs-backend/athena-driver": "1.4.4",
     "@cubejs-backend/base-driver": "1.1.10",
     "@cubejs-backend/bigquery-driver": "1.1.11",
     "@cubejs-backend/clickhouse-driver": "1.1.11",
@@ -69,7 +69,7 @@
     "@cubejs-backend/postgres-driver": "1.1.11",
     "@cubejs-backend/query-orchestrator": "1.1.10",
     "@cubejs-backend/server-core": "1.1.11",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "@cubejs-backend/snowflake-driver": "1.1.10",
     "@cubejs-backend/testing-shared": "1.1.11",
     "@cubejs-client/core": "^1.0.0",

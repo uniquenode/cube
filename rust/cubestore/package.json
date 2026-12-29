@@ -37,7 +37,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "@octokit/core": "^3.2.5",
     "source-map-support": "^0.5.19"
   },

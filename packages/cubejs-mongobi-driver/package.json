@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@cubejs-backend/base-driver": "1.1.10",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "@types/node": "^18",
     "generic-pool": "^3.8.2",
     "moment": "^2.29.1",

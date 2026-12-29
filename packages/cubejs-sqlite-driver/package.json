@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@cubejs-backend/base-driver": "1.1.10",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "sqlite3": "^5.1.7"
   },
   "license": "Apache-2.0",
