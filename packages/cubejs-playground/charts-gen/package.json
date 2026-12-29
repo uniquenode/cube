@@ -9,7 +9,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@cubejs-backend/shared": "^0.28.2",
+    "@cubejs-backend/shared": "^1.4.4",
     "@cubejs-backend/templates": "^0.28.2",
     "@cubejs-templates/core": "^0.0.7",
     "change-case": "^4.1.1",

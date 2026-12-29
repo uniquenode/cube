@@ -29,7 +29,7 @@
   "dependencies": {
     "@cubejs-backend/base-driver": "1.1.10",
     "@cubejs-backend/postgres-driver": "1.1.11",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "@types/pg": "^8.6.0",
     "pg": "^8.6.0",
     "semver": "^7.6.3"

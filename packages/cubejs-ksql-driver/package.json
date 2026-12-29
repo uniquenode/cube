@@ -27,7 +27,7 @@
   "dependencies": {
     "@cubejs-backend/base-driver": "1.1.10",
     "@cubejs-backend/schema-compiler": "1.1.11",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "async-mutex": "0.3.2",
     "axios": "^0.21.1",
     "kafkajs": "^2.2.3",

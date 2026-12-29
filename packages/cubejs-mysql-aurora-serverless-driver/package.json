@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@cubejs-backend/base-driver": "1.1.10",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "@types/mysql": "^2.15.15",
     "aws-sdk": "^2.787.0",
     "data-api-client": "^1.1.0"

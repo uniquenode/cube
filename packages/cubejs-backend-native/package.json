@@ -45,7 +45,7 @@
   },
   "dependencies": {
     "@cubejs-backend/cubesql": "1.1.10",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "@cubejs-infra/post-installer": "^0.0.7"
   },
   "resources": {

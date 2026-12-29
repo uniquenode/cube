@@ -96,7 +96,7 @@
     "@cubejs-backend/postgres-driver": "1.1.11",
     "@cubejs-backend/query-orchestrator": "1.1.10",
     "@cubejs-backend/schema-compiler": "1.1.11",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "@cubejs-backend/testing-shared": "1.1.11",
     "@cubejs-client/ws-transport": "^1.0.0",
     "dedent": "^0.7.0",

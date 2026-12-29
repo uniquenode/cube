@@ -29,9 +29,9 @@
   ],
   "dependencies": {
     "@cubejs-backend/base-driver": "1.1.10",
-    "@cubejs-backend/jdbc-driver": "1.1.10",
+    "@cubejs-backend/jdbc-driver": "1.4.4",
     "@cubejs-backend/schema-compiler": "1.1.11",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "node-fetch": "^2.6.1",
     "ramda": "^0.27.2",
     "source-map-support": "^0.5.19",

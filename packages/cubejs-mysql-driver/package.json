@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@cubejs-backend/base-driver": "1.1.10",
-    "@cubejs-backend/shared": "1.1.10",
+    "@cubejs-backend/shared": "1.4.4",
     "@types/mysql": "^2.15.21",
     "generic-pool": "^3.6.0",
     "mysql": "^2.18.1"
